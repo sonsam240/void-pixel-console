@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="data:,"><title>Pixel — Play it back</title><link rel="preload" href="assets/inter-variable.ttf" as="font" type="font/ttf" crossorigin><style>html,body{background:#788d35}</style><link rel="stylesheet" href="style.css"></head>
+<body>
+<main id="experience">
+ <section class="hero" aria-label="Интерактивная консоль Pixel">
+ <div class="hero-sticky">
+  <div id="editorialBackdrop" aria-hidden="true"><div class="ed-brand"><img src="assets/void-logo.svg" alt="VØID" width="53" height="19"></div><div class="ed-nav"><span>WORKS</span><span>ABOUT</span><span>INSIGHTS</span><span>PROCESS</span><span>CONNECT</span></div><div class="ed-contact"><span>For Inquiries</span><br>HELLO@EXEMPLE.COM</div><div class="ed-title-left">Ident.<br>/ FW.26</div><div class="ed-research">VISUAL RESEARCH</div><div class="ed-edition">VOL. 001 / 2026</div><div class="ed-title-right">NEW<br>REALITY</div><p class="ed-description"><span>A CONTINUOUS EXPLORATION OF DIGITAL</span><span>CULTURE, HUMAN IDENTITY AND THE EVOLVING</span><span>RELATIONSHIP BETWEEN TECHNOLOGY AND</span><span>VISUAL EXPRESSION. EXPERIMENTING WITH</span><span>NEW FORMS OF PERCEPTION AND INTERACTION.</span></p><div class="ed-bottom-left">SCROLL TO EXPLORE</div><div class="ed-bottom-right">VLADIVOSTOK / UTC+10</div></div><div id="stage"></div><div id="liquid"></div>
+  <header><a class="wordmark" href="#" aria-label="Pixel, начало">✣</a><span class="header-center" aria-hidden="true">◉</span><nav><button id="openControls">Настроить <span>↗</span></button><button id="sound" aria-pressed="false">Звук выкл. <span>↗</span></button></nav></header>
+  <div class="title"><h1>Pixel play</h1><p>THE FUTURE FEELS A LITTLE LIKE THE PAST.</p></div>
+  <div class="edition">PIXEL CONSOLE<br>JAPAN, ON REPEAT.<br><span>01 — VHS EDITION</span></div>
+  <div class="bottom"><span id="loadState" role="status">Загрузка модели…</span><button id="turn">Повернуть консоль <span>↻</span></button><a href="#details">Листайте дальше <span>↓</span></a></div>
+  <div id="cursor" aria-hidden="true"></div>
+ </div>
+ </section>
+ <section class="details" id="details"><span class="eyebrow">A LITTLE NOSTALGIA. A LOT OF PLAY.</span><h2>Old soul.<br><em>New dimension.</em></h2><p>Знакомый предмет.<br>Совсем другое ощущение.</p><button id="backTop">Ещё один поворот ↗</button></section>
+</main>
+<aside id="settings" aria-label="Настройки примера"><div class="panelHead"><strong>Управление сценой</strong><button id="closeControls" aria-label="Закрыть настройки">×</button></div><p>Видео · Cars In Japan On VHS</p><label>Scanlines <input id="scan" type="range" min="0" max="0.7" step="0.01" value="0"><output id="scanValue">0%</output></label><label>Поворот света <input id="light" type="range" min="-180" max="180" step="1" value="0"><output id="lightValue">0°</output></label><label>Реакция на курсор <input id="flow" type="range" min="0" max="1" step="0.01" value="0.65"></label><label class="check"><input type="checkbox" id="motion" checked> Движение модели</label><button class="panelButton" id="reset">Сбросить вид</button><a class="panelButton" href="../viewer-desktop/console-viewer-desktop.html">Открыть полную панель ↗</a></aside>
+<video id="screenVideo" src="assets/cars-japan-vhs.mp4" autoplay muted loop playsinline preload="auto" hidden></video>
+<script type="module" src="hero.js"></script>
+</body></html>
